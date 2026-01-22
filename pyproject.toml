@@ -17,3 +17,10 @@ dependencies = [
 [tool.pytest.ini_options]
 minversion = "8.0"
 addopts = "-q"
+
+[tool.hatch.build.targets.wheel]
+packages = ["backend"]
+include = ["app", "data"]
+
+[tool.hatch.build.targets.sdist]
+include = ["app", "backend", "data", "pyproject.toml", "README.md"]
