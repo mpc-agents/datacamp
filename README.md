@@ -20,6 +20,12 @@ uv pip install -e .
 python -m backend.ingest --csv data/sample.csv --db data/events.duckdb
 ```
 
+## Verification
+```bash
+python -m backend.ingest --csv data/sample.csv --db data/events.duckdb
+pytest
+```
+
 ## Run the Streamlit app
 ```bash
 streamlit run app/app.py
