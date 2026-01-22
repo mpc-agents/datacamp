@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "datacamp-mvp"
+version = "0.1.0"
+description = "MVP scaffold for CSV to DuckDB to Streamlit"
+requires-python = ">=3.11"
+dependencies = [
+  "duckdb>=1.0.0",
+  "pydantic>=2.6.0",
+  "pytest>=8.0.0",
+  "streamlit>=1.32.0",
+]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-q"
